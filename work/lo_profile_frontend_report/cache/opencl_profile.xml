@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<profile>
+ <version>LibreOffice v1</version>
+ <device>
+  <type>opencl</type>
+  <name>NVIDIA GeForce RTX 5070 Laptop GPU</name>
+  <driver>592.01</driver>
+  <time>12294</time>
+  <errors>false</errors>
+ </device>
+ <device>
+  <type>opencl</type>
+  <name>Intel(R) Graphics</name>
+  <driver>32.0.101.8243</driver>
+  <time>31812</time>
+  <errors>false</errors>
+ </device>
+ <device>
+  <type>native</type>
+  <time>1861632</time>
+  <errors>false</errors>
+ </device>
+</profile>
